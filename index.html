@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Azizi Home Decoration · Décoration et architecture d'intérieur à Oujda</title>
+<meta name="description" content="Azizi Home Decoration, Oujda, Route Jerada. Décoration, architecture d'intérieur et tapisserie sur mesure avec les tissus, luminaires et mobilier des grandes maisons européennes.">
+<meta name="theme-color" content="#0c0b0a">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Azizi Home Decoration · Décoration et architecture d'intérieur à Oujda">
+<meta property="og:description" content="Décoration, architecture d'intérieur et tapisserie sur mesure, avec les tissus, luminaires et mobilier des grandes maisons européennes. Showroom Route Jerada, Oujda.">
+<meta property="og:image" content="https://lucky255saturn.github.io/azizi-home-demo/img/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://lucky255saturn.github.io/azizi-home-demo/">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230c0b0a'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Cormorant Garamond,Georgia,serif' font-size='34' fill='%23d9b86a'%3EAZ%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --paper:#F6F3EE;--paper-2:#EDE8DF;--line:rgba(21,20,18,.12);
+  --ink:#151412;--ink-70:rgba(21,20,18,.72);--ink-50:rgba(21,20,18,.5);
+  --noir:#0C0B0A;--noir-2:#141312;--ivoire:#F3EEE4;--ivoire-60:rgba(243,238,228,.62);--line-d:rgba(243,238,228,.14);
+  --gold:#A8792A;--gold-l:#D9B86A;--gold-grad:linear-gradient(135deg,#E9CF8B,#C59A45 45%,#A8792A 70%,#D9B86A);
+  --serif:"Cormorant Garamond","Cormorant","EB Garamond",Georgia,serif;
+  --sans:"Jost","Futura","Avenir Next","Helvetica Neue",Arial,sans-serif;
+  --ease:cubic-bezier(.19,1,.22,1);--w:1320px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;font-size:16px;line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+body.lock{overflow:hidden}
+::selection{background:var(--gold);color:#fff}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:1.5px solid var(--gold);outline-offset:4px}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.05;letter-spacing:-.005em}
+.wrap{width:100%;max-width:var(--w);margin:0 auto;padding:0 24px}
+@media(min-width:800px){.wrap{padding:0 56px}}
+.tag{font-size:11px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--gold)}
+.tag.dim{color:var(--ink-50)}
+.serif-i{font-family:var(--serif);font-style:italic;font-weight:300}
+
+/* ---------- Ouverture ---------- */
+.loader{position:fixed;inset:0;z-index:100;background:var(--noir);display:grid;place-items:center;transition:transform 1.1s var(--ease),visibility 0s 1.1s}
+.loader.done{transform:translateY(-100%);visibility:hidden}
+.loader .mono{width:72px;height:72px;opacity:0;transform:translateY(8px);animation:mono 1s var(--ease) .1s forwards}
+.loader .bar{position:absolute;left:50%;bottom:22%;width:1px;height:0;background:var(--gold-l);animation:bar .9s var(--ease) .35s forwards}
+@keyframes mono{to{opacity:1;transform:none}}
+@keyframes bar{to{height:64px}}
+
+/* ---------- Header ---------- */
+.hd{position:fixed;inset:0 0 auto 0;z-index:50;color:var(--ivoire);padding:26px 0;transition:padding .4s,background .4s,color .4s,border-color .4s;border-bottom:1px solid transparent}
+.hd.on{padding:14px 0;background:rgba(246,243,238,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--ink);border-color:var(--line)}
+.hd .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand svg{width:40px;height:40px;flex:none}
+.brand span{display:none;font-family:var(--serif);font-weight:400;font-size:17px;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+@media(min-width:700px){.brand span{display:block}}
+.nav{display:none;gap:36px;list-style:none;justify-self:center}
+.nav a{font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;position:relative;padding:6px 0}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+.nav a:hover::after{transform:scaleX(1);transform-origin:left}
+@media(min-width:1040px){.nav{display:flex}}
+.hd-r{display:flex;align-items:center;gap:10px;justify-self:end}
+.pill{display:inline-flex;align-items:center;gap:10px;height:42px;padding:0 20px;border-radius:21px;font-size:11.5px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;background:var(--gold-grad);color:#1b1305;transition:transform .35s var(--ease),box-shadow .35s}
+.pill:hover{transform:translateY(-1px);box-shadow:0 12px 30px -12px rgba(168,121,42,.8)}
+.pill svg{width:15px;height:15px;fill:currentColor}
+.pill b{display:none;font-weight:500}@media(min-width:560px){.pill b{display:inline}}
+.mb{width:42px;height:42px;border:1px solid currentColor;border-radius:50%;display:grid;place-items:center;opacity:.85}
+.mb i{position:relative;display:block;width:16px;height:1px;background:currentColor}
+.mb i::before,.mb i::after{content:"";position:absolute;left:0;width:16px;height:1px;background:currentColor;transition:transform .4s var(--ease),top .4s var(--ease)}
+.mb i::before{top:-5px}.mb i::after{top:5px}
+.mb[aria-expanded="true"] i{background:transparent}
+.mb[aria-expanded="true"] i::before{top:0;transform:rotate(45deg)}.mb[aria-expanded="true"] i::after{top:0;transform:rotate(-45deg)}
+@media(min-width:1040px){.mb{display:none}}
+.sheet{position:fixed;inset:0;z-index:45;background:var(--noir);color:var(--ivoire);display:flex;flex-direction:column;justify-content:center;padding:0 32px;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
+.sheet.open{opacity:1;visibility:visible}
+.sheet a{font-family:var(--serif);font-weight:300;font-size:46px;line-height:1.3;opacity:0;transform:translateY(14px);transition:opacity .5s,transform .7s var(--ease)}
+.sheet.open a{opacity:1;transform:none}
+.sheet.open a:nth-child(2){transition-delay:.05s}.sheet.open a:nth-child(3){transition-delay:.1s}.sheet.open a:nth-child(4){transition-delay:.15s}.sheet.open a:nth-child(5){transition-delay:.2s}
+.sheet p{margin-top:40px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--ivoire-60)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden;color:var(--ivoire);background:var(--noir)}
+.hero picture,.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero img{transform:scale(1.12);transition:transform 8s var(--ease)}
+body.in .hero img{transform:scale(1)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,11,10,.42),rgba(12,11,10,0) 55%),linear-gradient(180deg,rgba(12,11,10,.38) 0%,rgba(12,11,10,0) 32%,rgba(12,11,10,.2) 58%,rgba(12,11,10,.8) 100%)}
+.hero .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(40px,7vh,84px)}
+.hero-grid{display:grid;gap:28px;align-items:end}
+@media(min-width:960px){.hero-grid{grid-template-columns:1.4fr 1fr;gap:60px}}
+.hero .tag{color:var(--gold-l);margin-bottom:22px;display:block;font-size:10px;text-shadow:0 1px 14px rgba(0,0,0,.5)}
+.hero h1{text-shadow:0 2px 30px rgba(0,0,0,.25)}
+.hero h1{font-size:clamp(46px,7.4vw,108px);line-height:.98;max-width:12ch}
+.hero h1 em{font-style:italic;font-weight:300}
+.hero-side{display:grid;gap:26px}
+.hero-side p{max-width:42ch;font-size:clamp(15px,1.35vw,17px);color:var(--ivoire-60);line-height:1.75}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;height:54px;padding:0 28px;font-size:11.5px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;transition:transform .35s var(--ease),background .35s,color .35s,border-color .35s,box-shadow .35s}
+.btn svg{width:16px;height:16px;fill:currentColor}
+.btn.gold{background:var(--gold-grad);color:#1b1305;box-shadow:0 18px 40px -20px rgba(168,121,42,.9)}
+.btn.gold:hover{transform:translateY(-2px)}
+.btn.line{border:1px solid rgba(243,238,228,.5);color:var(--ivoire)}
+.btn.line:hover{border-color:var(--ivoire);background:rgba(243,238,228,.08)}
+.btn.ink{border:1px solid var(--ink);color:var(--ink)}
+.btn.ink:hover{background:var(--ink);color:var(--paper)}
+.hero-foot{display:none;position:absolute;left:0;right:0;bottom:0;z-index:2;border-top:1px solid rgba(243,238,228,.14)}
+@media(min-width:760px){.hero-foot{display:block}}
+.hero-foot .wrap{display:flex;flex-direction:row;padding-bottom:0;justify-content:space-between;align-items:center;height:52px;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--ivoire-60)}
+.hero-foot span:last-child{display:flex;align-items:center;gap:12px}
+.hero-foot i{display:block;width:40px;height:1px;background:var(--ivoire-60);transform-origin:left;animation:scroll 2.6s var(--ease) infinite}
+@keyframes scroll{0%{transform:scaleX(0);transform-origin:left}50%{transform:scaleX(1);transform-origin:left}51%{transform-origin:right}100%{transform:scaleX(0);transform-origin:right}}
+/* entrée du hero */
+.up{opacity:0;transform:translateY(28px);transition:opacity 1.1s var(--ease),transform 1.2s var(--ease)}
+body.in .up{opacity:1;transform:none}
+.up[data-i="1"]{transition-delay:.15s}.up[data-i="2"]{transition-delay:.3s}.up[data-i="3"]{transition-delay:.45s}
+
+/* ---------- Sections ---------- */
+.sec{padding:clamp(96px,12vw,176px) 0}
+.sec.tight{padding:clamp(72px,9vw,128px) 0}
+.sec.stone{background:var(--paper-2)}
+.head{display:grid;gap:16px;margin-bottom:clamp(48px,6vw,88px)}
+.head h2{font-size:clamp(38px,5vw,72px);max-width:16ch}
+.head h2 em{font-style:italic}
+.head p{color:var(--ink-70);max-width:44ch}
+@media(min-width:900px){.head.two{grid-template-columns:1fr auto;align-items:end}.head.two p{justify-self:end}}
+
+/* Manifeste */
+.manifesto{text-align:center}
+.manifesto p{font-family:var(--serif);font-weight:300;font-size:clamp(28px,3.6vw,50px);line-height:1.25;max-width:26ch;margin:0 auto}
+.manifesto p em{font-style:italic;color:var(--gold)}
+.manifesto .tag{display:block;margin-top:34px}
+
+/* À propos */
+.about .wrap{display:grid;gap:56px;align-items:center}
+@media(min-width:960px){.about .wrap{grid-template-columns:1.05fr .95fr;gap:100px}}
+.about-fig{position:relative}
+.about-fig .main{aspect-ratio:4/3;overflow:hidden}
+.about-fig .small{position:absolute;right:-16px;bottom:-46px;width:38%;aspect-ratio:3/4;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.45);border:6px solid var(--paper)}
+@media(min-width:960px){.about-fig .small{right:-40px}}
+.about-fig img{width:100%;height:100%;object-fit:cover}
+.about h2{font-size:clamp(36px,4.4vw,62px);margin:20px 0 26px}
+.about h2 em{font-style:italic}
+.about p{color:var(--ink-70);max-width:52ch;margin-bottom:18px}
+.facts{list-style:none;margin-top:34px;border-top:1px solid var(--line)}
+.facts li{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:15px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.facts li span:first-child{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-50);font-weight:500;padding-top:4px}
+@media(max-width:480px){.facts li{grid-template-columns:1fr;gap:4px}}
+
+/* Services : liste éditoriale + image qui suit */
+.svc{display:grid;gap:40px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:960px){.svc{grid-template-columns:1fr 1fr;gap:80px;align-items:start}}
+.svc-list{list-style:none;border-top:1px solid var(--line)}
+.svc-list li{border-bottom:1px solid var(--line)}
+.svc-list a{display:grid;gap:8px;padding:30px 0;transition:padding .5s var(--ease)}
+.svc-list a:hover{padding-left:14px}
+.svc-list h3{font-size:clamp(28px,3vw,40px);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 20px}
+.svc-list h3 span{font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-50);font-weight:500;white-space:nowrap}
+.svc-list p{color:var(--ink-70);max-width:48ch;font-size:15px}
+.svc-list .m{width:100%;aspect-ratio:4/3;overflow:hidden;margin-bottom:14px}
+.svc-list .m img{width:100%;height:100%;object-fit:cover}
+@media(min-width:960px){.svc-list .m{display:none}}
+.svc-fig{display:none;position:sticky;top:110px;aspect-ratio:4/5;overflow:hidden;background:var(--paper-2)}
+@media(min-width:960px){.svc-fig{display:block}}
+.svc-fig img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .9s var(--ease),transform 1.4s var(--ease)}
+.svc-fig img.on{opacity:1;transform:scale(1)}
+.svc-fig figcaption{position:absolute;left:22px;bottom:20px;color:var(--ivoire);font-size:11px;letter-spacing:.24em;text-transform:uppercase;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+
+/* Réalisations : grille éditoriale */
+.gal{display:grid;gap:22px}
+@media(min-width:760px){.gal{grid-template-columns:repeat(12,1fr);gap:28px}}
+.p{display:block}
+.p .m{overflow:hidden;background:var(--paper-2)}
+.p .m img{width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ease)}
+.p:hover .m img{transform:scale(1.04)}
+.p .c{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:14px 0 0}
+.p .c b{font-family:var(--serif);font-weight:400;font-size:22px;line-height:1.2}
+.p .c span{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-50);font-weight:500;white-space:nowrap}
+.p.r34 .m{aspect-ratio:3/4}.p.r43 .m{aspect-ratio:4/3}.p.r169 .m{aspect-ratio:16/9}.p.r32 .m{aspect-ratio:3/2}
+@media(min-width:760px){.p.s5{grid-column:span 5}.p.s7{grid-column:span 7}.p.s4{grid-column:span 4}.p.s8{grid-column:span 8}.p.s12{grid-column:span 12}.p.s7{margin-top:80px}.p.s8{margin-top:60px}}
+.gal-foot{margin-top:56px;display:flex;justify-content:center}
+/* révélation des images */
+.rv-img img{clip-path:inset(100% 0 0 0);transform:scale(1.15);transition:clip-path 1.4s var(--ease),transform 1.8s var(--ease)}
+.rv-img.in img{clip-path:inset(0 0 0 0);transform:scale(1)}
+
+/* Bande plein écran */
+.band{position:relative;height:clamp(460px,70vh,720px);overflow:hidden;color:var(--ivoire);background:var(--noir)}
+.band img{position:absolute;left:0;top:-12%;width:100%;height:124%;object-fit:cover;will-change:transform}
+.band::after{content:"";position:absolute;inset:0;background:rgba(12,11,10,.5)}
+.band .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:28px}
+.band h2{font-size:clamp(34px,4.6vw,66px);max-width:20ch}
+.band h2 em{font-style:italic}
+.band p{color:var(--ivoire-60);font-size:15px;max-width:44ch}
+
+/* Contact */
+.contact .wrap{display:grid;gap:56px}
+@media(min-width:960px){.contact .wrap{grid-template-columns:.9fr 1.1fr;gap:100px}}
+.contact h2{font-size:clamp(36px,4.4vw,62px);margin:20px 0 20px}
+.contact h2 em{font-style:italic}
+.contact .intro{color:var(--ink-70);max-width:40ch;margin-bottom:36px}
+.coords{list-style:none;border-top:1px solid var(--line)}
+.coords li{padding:18px 0;border-bottom:1px solid var(--line);display:grid;gap:4px}
+.coords li span{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-50);font-weight:500}
+.coords li b{font-family:var(--serif);font-weight:400;font-size:24px}
+.coords a:hover{color:var(--gold)}
+.contact .btn{margin-top:30px}
+.form{background:#fff;border:1px solid var(--line);padding:clamp(28px,4vw,52px)}
+.form h3{font-size:34px;margin-bottom:8px}
+.form>p{font-size:14px;color:var(--ink-70);margin-bottom:34px}
+.f{display:grid;gap:8px;margin-bottom:26px}
+.f label{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-50);font-weight:500}
+.f input,.f textarea{width:100%;background:transparent;border:0;border-bottom:1px solid rgba(21,20,18,.25);font:inherit;font-size:17px;color:var(--ink);padding:8px 0 12px;outline:none;transition:border-color .3s;resize:vertical}
+.f textarea{min-height:120px}
+.f input:focus,.f textarea:focus{border-color:var(--gold)}
+.f input:focus-visible,.f textarea:focus-visible{outline:none}
+.form .btn{width:100%;margin-top:6px}
+.form small{display:block;margin-top:16px;font-size:12.5px;color:var(--ink-50);text-align:center}
+
+/* Footer */
+.ft{background:var(--noir);color:var(--ivoire);padding:72px 0 30px}
+.ft .wrap{display:grid;gap:36px}
+@media(min-width:860px){.ft .wrap{grid-template-columns:1.5fr 1fr 1fr 1fr}}
+.ft svg{width:54px;height:54px;margin-bottom:16px}
+.ft p{font-size:14px;color:var(--ivoire-60);max-width:30ch}
+.ft h4{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--gold-l);font-weight:500;margin-bottom:16px}
+.ft ul{list-style:none;display:grid;gap:9px}
+.ft ul a,.ft ul li{font-size:14.5px;color:var(--ivoire-60)}
+.ft ul a:hover{color:var(--ivoire)}
+.legal{grid-column:1/-1;border-top:1px solid var(--line-d);padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:12px;color:var(--ivoire-60)}
+
+.fab{position:fixed;right:18px;bottom:18px;z-index:30;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(37,211,102,.7);transition:transform .3s var(--ease)}
+.fab:hover{transform:scale(1.06)}.fab svg{width:28px;height:28px;fill:#fff}
+@media(min-width:1040px){.fab{display:none}}
+
+.rv{opacity:0;transform:translateY(26px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv[data-d="1"]{transition-delay:.1s}.rv[data-d="2"]{transition-delay:.2s}.rv[data-d="3"]{transition-delay:.3s}
+
+.toast{position:fixed;left:50%;bottom:92px;transform:translate(-50%,16px);z-index:60;background:var(--ink);color:var(--paper);padding:14px 22px;font-size:14px;opacity:0;visibility:hidden;transition:.35s;max-width:90vw;text-align:center}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+@media(prefers-reduced-motion:reduce){
+  .loader{display:none}.up,.rv{opacity:1;transform:none;transition:none}
+  .rv-img img,.hero img{clip-path:none;transform:none;transition:none}
+  .hero-foot i{animation:none}.band img{top:0;height:100%}
+}
+</style>
+</head>
+<body class="lock">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9CF8B"/><stop offset=".45" stop-color="#C59A45"/><stop offset=".7" stop-color="#A8792A"/><stop offset="1" stop-color="#D9B86A"/></linearGradient>
+  <symbol id="az" viewBox="0 0 100 100"><text x="50" y="64" text-anchor="middle" font-family="Cormorant Garamond,Georgia,serif" font-weight="400" font-size="54" letter-spacing="-2" fill="url(#g)">AZ</text><rect x="24" y="78" width="52" height="1" fill="url(#g)"/></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 1.67c4.54 0 8.23 3.7 8.23 8.24 0 4.54-3.69 8.23-8.23 8.23-1.48 0-2.93-.39-4.19-1.15l-.3-.17-3.12.82.83-3.04-.2-.32a8.2 8.2 0 0 1-1.26-4.38c.01-4.54 3.7-8.23 8.24-8.23M8.53 7.33c-.16 0-.43.06-.66.31-.22.25-.87.86-.87 2.07 0 1.22.89 2.39 1 2.56.14.17 1.76 2.67 4.25 3.73.59.27 1.05.42 1.41.53.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.27-.25-.14-1.47-.74-1.69-.82-.23-.08-.37-.12-.56.12-.16.25-.64.81-.78.97-.15.17-.29.19-.53.07-.26-.13-1.06-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.12-.24-.01-.39.11-.5.11-.11.27-.29.37-.44.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.11-.56-1.35-.77-1.84-.2-.48-.4-.42-.56-.43-.14 0-.3-.01-.47-.01"/></symbol>
+</defs></svg>
+
+<div class="loader" id="loader" aria-hidden="true"><svg class="mono"><use href="#az"/></svg><i class="bar"></i></div>
+
+<header class="hd" id="hd">
+  <div class="wrap">
+    <a class="brand" href="#accueil" aria-label="Azizi Home Decoration, accueil"><svg><use href="#az"/></svg><span>Azizi Home Decoration</span></a>
+    <ul class="nav">
+      <li><a href="#accueil">Accueil</a></li><li><a href="#apropos">À propos</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#services">Services</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hd-r">
+      <a class="pill" href="https://wa.me/212661442978?text=Bonjour%20Azizi%20Home%20Decoration%2C%20je%20souhaite%20un%20devis." target="_blank" rel="noopener"><svg><use href="#wa"/></svg><b>WhatsApp</b></a>
+      <button class="mb" id="mb" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="sheet"><i></i></button>
+    </div>
+  </div>
+</header>
+<nav class="sheet" id="sheet" aria-hidden="true">
+  <a href="#accueil">Accueil</a><a href="#apropos">À propos</a><a href="#realisations">Réalisations</a><a href="#services">Services</a><a href="#contact">Contact</a>
+  <p>Route Jerada, Oujda · +212 6 61 44 29 78</p>
+</nav>
+
+<!-- Hero -->
+<section class="hero" id="accueil">
+  <picture>
+    <source media="(max-width:759px)" srcset="img/hero-m.jpg">
+    <img src="img/hero.jpg" alt="Salon d'une villa à Oujda décoré par Azizi Home Decoration : velours bordeaux, marbre noir, laiton et arche marocaine" fetchpriority="high">
+  </picture>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="tag up" data-i="0">Décoration & architecture d'intérieur · Oujda</span>
+        <h1 class="up" data-i="1">L'art de sublimer <em>votre intérieur.</em></h1>
+      </div>
+      <div class="hero-side">
+        <p class="up" data-i="2">Décoration, architecture d'intérieur et tapisserie sur mesure, avec les tissus, luminaires et mobilier des grandes maisons européennes.</p>
+        <div class="btns up" data-i="3">
+          <a class="btn gold" href="https://wa.me/212661442978?text=Bonjour%20Azizi%20Home%20Decoration%2C%20je%20souhaite%20un%20devis." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Demander un devis</a>
+          <a class="btn line" href="#realisations">Voir les réalisations</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-foot"><div class="wrap"><span>Oujda · Route Jerada</span><span>Défiler <i></i></span></div></div>
+</section>
+
+<!-- Manifeste -->
+<section class="sec tight manifesto">
+  <div class="wrap">
+    <p class="rv">Chaque projet commence par une matière, <em>un velours, un marbre, un laiton,</em> et nous composons le reste autour.</p>
+    <span class="tag dim rv" data-d="1">Azizi Home Decoration</span>
+  </div>
+</section>
+
+<!-- À propos -->
+<section class="sec stone about" id="apropos">
+  <div class="wrap">
+    <div class="about-fig">
+      <div class="main rv-img"><img src="img/atelier.jpg" alt="Nuancier de tissus, échantillon de marbre et plan d'architecte au showroom Azizi Home Decoration" loading="lazy"></div>
+      <div class="small rv-img"><img src="img/rideaux.jpg" alt="Rideaux en velours bordeaux confectionnés sur mesure" loading="lazy"></div>
+    </div>
+    <div>
+      <span class="tag rv">À propos</span>
+      <h2 class="rv" data-d="1">Une maison de décoration à Oujda, <em>des matières venues d'Europe.</em></h2>
+      <p class="rv" data-d="2">Azizi Home Decoration conçoit et réalise des intérieurs pour les villas, appartements et espaces professionnels de l'Oriental. Tissus, luminaires, revêtements et mobilier sont sélectionnés auprès de maisons européennes, puis confectionnés et posés par notre atelier.</p>
+      <p class="rv" data-d="2">Un seul interlocuteur du premier rendez-vous à la livraison, pour un résultat cohérent jusqu'au dernier détail.</p>
+      <ul class="facts rv" data-d="3">
+        <li><span>Showroom</span><span>Route Jerada, Oujda</span></li>
+        <li><span>Atelier</span><span>Tapisserie et confection sur place</span></li>
+        <li><span>Sourcing</span><span>Maisons européennes, échantillons au showroom</span></li>
+        <li><span>Études</span><span>Plans techniques et rendus 3D</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="head two">
+      <div><span class="tag rv">Services</span><h2 class="rv" data-d="1" style="margin-top:16px">Ce que nous <em>réalisons</em></h2></div>
+      <p class="rv" data-d="2">Chaque prestation peut être commandée seule ou intégrée à un projet complet.</p>
+    </div>
+    <div class="svc">
+      <ul class="svc-list rv" id="svcList">
+        <li><a href="#contact" data-img="0">
+          <div class="m"><img src="img/salon-marocain.jpg" alt="" loading="lazy"></div>
+          <h3>Décoration d'intérieur <span>Salons · Chambres · Réceptions</span></h3>
+          <p>Ambiance, couleurs, mobilier et luminaires choisis pièce par pièce, à partir des échantillons du showroom.</p>
+        </a></li>
+        <li><a href="#contact" data-img="1">
+          <div class="m"><img src="img/salle-a-manger.jpg" alt="" loading="lazy"></div>
+          <h3>Architecture d'intérieur <span>AHD</span></h3>
+          <p>Réagencement des volumes, plans techniques, rendus 3D et coordination des artisans, pour les villas, appartements et espaces professionnels.</p>
+        </a></li>
+        <li><a href="#contact" data-img="2">
+          <div class="m"><img src="img/rideaux.jpg" alt="" loading="lazy"></div>
+          <h3>Tapisserie sur mesure <span>Atelier</span></h3>
+          <p>Rideaux, voilages, têtes de lit et réfection de sièges, confectionnés dans notre atelier à partir de tissus de maisons européennes.</p>
+        </a></li>
+        <li><a href="#contact" data-img="3">
+          <div class="m"><img src="img/accessoires.jpg" alt="" loading="lazy"></div>
+          <h3>Accessoires & cosmétique déco <span>Showroom</span></h3>
+          <p>Parfums d'ambiance, bougies, textiles, luminaires et objets pour finir une pièce, disponibles au showroom.</p>
+        </a></li>
+      </ul>
+      <figure class="svc-fig rv" data-d="1" id="svcFig">
+        <img src="img/salon-marocain.jpg" alt="" class="on" loading="lazy">
+        <img src="img/salle-a-manger.jpg" alt="" loading="lazy">
+        <img src="img/rideaux.jpg" alt="" loading="lazy">
+        <img src="img/accessoires.jpg" alt="" loading="lazy">
+        <figcaption id="svcCap">Décoration d'intérieur</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Réalisations -->
+<section class="sec stone" id="realisations">
+  <div class="wrap">
+    <div class="head two">
+      <div><span class="tag rv">Réalisations</span><h2 class="rv" data-d="1" style="margin-top:16px">Projets livrés à Oujda <em>et dans l'Oriental</em></h2></div>
+      <p class="rv" data-d="2">Une sélection de pièces livrées. L'ensemble des projets est publié sur Instagram.</p>
+    </div>
+    <div class="gal">
+      <a class="p s5 r34" href="https://www.instagram.com/azizihomeofficial" target="_blank" rel="noopener"><div class="m rv-img"><img src="img/chambre.jpg" alt="Suite parentale avec tête de lit tapissée en velours vert et appliques laiton" loading="lazy"></div><div class="c"><b>Suite parentale</b><span>Tapisserie</span></div></a>
+      <a class="p s7 r43" href="https://www.instagram.com/azizihomeofficial" target="_blank" rel="noopener"><div class="m rv-img"><img src="img/salle-a-manger.jpg" alt="Salle à manger en noyer avec lustre laiton et moucharabieh contemporain" loading="lazy"></div><div class="c"><b>Salle à manger, villa</b><span>Architecture d'intérieur</span></div></a>
+      <a class="p s12 r169" href="https://www.instagram.com/azizihomeofficial" target="_blank" rel="noopener"><div class="m rv-img"><img src="img/salon-marocain.jpg" alt="Salon marocain contemporain avec banquettes en velours ivoire et bordeaux" loading="lazy"></div><div class="c"><b>Salon marocain contemporain</b><span>Décoration</span></div></a>
+      <a class="p s4 r34" href="https://www.instagram.com/azizihomeofficial" target="_blank" rel="noopener"><div class="m rv-img"><img src="img/bain.jpg" alt="Salle de bain en marbre Nero Marquina et robinetterie laiton" loading="lazy"></div><div class="c"><b>Salle de bain</b><span>Marbre</span></div></a>
+      <a class="p s8 r32" href="https://www.instagram.com/azizihomeofficial" target="_blank" rel="noopener"><div class="m rv-img"><img src="img/bibliotheque.jpg" alt="Bibliothèque et dressing en noyer sur mesure" loading="lazy"></div><div class="c"><b>Bibliothèque et dressing</b><span>Menuiserie</span></div></a>
+      <a class="p s5 r43" href="https://www.instagram.com/azizihomeofficial" target="_blank" rel="noopener"><div class="m rv-img"><img src="img/boutique.jpg" alt="Boutique avec comptoir en marbre noir et niches en arche" loading="lazy"></div><div class="c"><b>Boutique, Oujda</b><span>Espace professionnel</span></div></a>
+      <a class="p s7 r43" href="https://www.instagram.com/azizihomeofficial" target="_blank" rel="noopener"><div class="m rv-img"><img src="img/accessoires.jpg" alt="Bougie, diffuseur et vase en laiton sur console en marbre" loading="lazy"></div><div class="c"><b>Sélection cosmétique déco</b><span>Accessoires</span></div></a>
+    </div>
+    <div class="gal-foot rv"><a class="btn ink" href="https://www.instagram.com/azizihomeofficial" target="_blank" rel="noopener">Tout voir sur Instagram</a></div>
+  </div>
+</section>
+
+<!-- Bande -->
+<section class="band">
+  <img src="img/hero-m.jpg" alt="" id="bandImg" loading="lazy">
+  <div class="wrap">
+    <span class="tag rv" style="color:var(--gold-l)">Showroom · Route Jerada</span>
+    <h2 class="rv" data-d="1">Venez toucher les matières <em>avant de choisir.</em></h2>
+    <p class="rv" data-d="2">Tissus, marbres, laitons et luminaires sont exposés au showroom. Prenez rendez-vous, nous préparons une sélection pour votre pièce.</p>
+    <a class="btn gold rv" data-d="3" href="https://wa.me/212661442978?text=Bonjour%2C%20je%20souhaite%20prendre%20rendez-vous%20au%20showroom." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Prendre rendez-vous</a>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="tag rv">Contact</span>
+      <h2 class="rv" data-d="1">Parlez-nous de <em>votre pièce.</em></h2>
+      <p class="intro rv" data-d="2">Écrivez-nous sur WhatsApp ou passez au showroom. Nous répondons sous 24 h ouvrées.</p>
+      <ul class="coords rv" data-d="3">
+        <li><span>Showroom</span><b>Route Jerada, Oujda</b></li>
+        <li><span>Téléphone et WhatsApp</span><b><a href="tel:+212661442978">+212 6 61 44 29 78</a></b></li>
+        <li><span>Instagram</span><b><a href="https://www.instagram.com/azizihomeofficial" target="_blank" rel="noopener">@azizihomeofficial</a></b></li>
+      </ul>
+      <a class="btn gold rv" data-d="3" href="https://wa.me/212661442978?text=Bonjour%20Azizi%20Home%20Decoration%2C%20je%20souhaite%20un%20devis." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Écrire sur WhatsApp</a>
+    </div>
+    <form class="form rv" data-d="2" id="form" novalidate>
+      <h3>Demander un devis</h3>
+      <p>Votre message part directement sur notre WhatsApp.</p>
+      <div class="f"><label for="nom">Votre nom</label><input id="nom" name="nom" type="text" autocomplete="name" required></div>
+      <div class="f"><label for="tel">Votre numéro WhatsApp</label><input id="tel" name="tel" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div class="f"><label for="msg">Votre projet</label><textarea id="msg" name="msg" placeholder="Pièce, surface approximative, ce que vous aimeriez changer" required></textarea></div>
+      <button class="btn gold" type="submit"><svg><use href="#wa"/></svg>Envoyer sur WhatsApp</button>
+      <small>Les trois champs sont nécessaires pour envoyer la demande.</small>
+    </form>
+  </div>
+</section>
+
+<footer class="ft">
+  <div class="wrap">
+    <div><svg><use href="#az"/></svg><p>Azizi Home Decoration. Décoration, architecture d'intérieur et tapisserie sur mesure à Oujda.</p></div>
+    <div><h4>Pages</h4><ul><li><a href="#apropos">À propos</a></li><li><a href="#services">Services</a></li><li><a href="#realisations">Réalisations</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h4>Univers</h4><ul><li><a href="#services">Articles</a></li><li><a href="#services">Cosmétique</a></li><li><a href="#services">AHD</a></li><li><a href="#services">Tapisserie</a></li></ul></div>
+    <div><h4>Nous joindre</h4><ul><li><a href="https://wa.me/212661442978" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://www.instagram.com/azizihomeofficial" target="_blank" rel="noopener">Instagram</a></li><li><a href="tel:+212661442978">+212 6 61 44 29 78</a></li><li>Route Jerada, Oujda</li></ul></div>
+    <div class="legal"><span>© <span id="y"></span> Azizi Home Decoration, Oujda</span><span><a href="#">Mentions légales</a> · <a href="#">Confidentialité</a></span></div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/212661442978?text=Bonjour%20Azizi%20Home%20Decoration%2C%20je%20souhaite%20un%20devis." target="_blank" rel="noopener" aria-label="Écrire sur WhatsApp"><svg><use href="#wa"/></svg></a>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+  var WA='212661442978', reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.getElementById('y').textContent=new Date().getFullYear();
+
+  /* Ouverture : rideau puis entrée du hero */
+  var loader=document.getElementById('loader');
+  function open(){loader.classList.add('done');document.body.classList.remove('lock');requestAnimationFrame(function(){document.body.classList.add('in')})}
+  if(reduce){open()}else{
+    var img=document.querySelector('.hero img'),started=false;
+    function go(){if(started)return;started=true;setTimeout(open,900)}
+    if(img.complete)go();else{img.addEventListener('load',go);img.addEventListener('error',go)}
+    setTimeout(go,2500);
+  }
+
+  /* Header */
+  var hd=document.getElementById('hd');
+  function sc(){hd.classList.toggle('on',scrollY>innerHeight*.6)} addEventListener('scroll',sc,{passive:true});sc();
+
+  /* Menu mobile */
+  var mb=document.getElementById('mb'),sheet=document.getElementById('sheet');
+  function menu(o){mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');sheet.classList.toggle('open',o);sheet.setAttribute('aria-hidden',!o);document.body.classList.toggle('lock',o)}
+  mb.addEventListener('click',function(){menu(mb.getAttribute('aria-expanded')!=='true')});
+  sheet.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){menu(false)})});
+  addEventListener('keydown',function(e){if(e.key==='Escape')menu(false)});
+
+  /* Services : l'image suit la ligne survolée */
+  var figImgs=document.querySelectorAll('#svcFig img'),cap=document.getElementById('svcCap');
+  document.querySelectorAll('#svcList a').forEach(function(a){
+    function on(){var i=+a.dataset.img;figImgs.forEach(function(im,k){im.classList.toggle('on',k===i)});cap.textContent=a.querySelector('h3').firstChild.textContent.trim()}
+    a.addEventListener('mouseenter',on);a.addEventListener('focus',on);
+  });
+
+  /* Révélations */
+  var els=document.querySelectorAll('.rv,.rv-img');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(el){io.observe(el)});
+  }else els.forEach(function(el){el.classList.add('in')});
+
+  /* Parallaxe de la bande */
+  var band=document.querySelector('.band'),bandImg=document.getElementById('bandImg');
+  if(!reduce){
+    function px(){var r=band.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;var p=(r.top+r.height/2-innerHeight/2)/innerHeight;bandImg.style.transform='translateY('+(p*-9)+'%)'}
+    addEventListener('scroll',px,{passive:true});px();
+  }
+
+  /* Formulaire → WhatsApp */
+  var form=document.getElementById('form'),toast=document.getElementById('toast');
+  function say(m){toast.textContent=m;toast.classList.add('show');clearTimeout(say.t);say.t=setTimeout(function(){toast.classList.remove('show')},3200)}
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nom=form.nom.value.trim(),tel=form.tel.value.trim(),msg=form.msg.value.trim();
+    var miss=[!nom&&'votre nom',!tel&&'votre numéro',!msg&&'votre projet'].filter(Boolean);
+    if(miss.length){say('Il manque '+miss.join(', ')+'.');(form.querySelector(':invalid')||form.nom).focus();return}
+    var text='Bonjour Azizi Home Decoration,\n\nJe suis '+nom+' ('+tel+').\n\nMon projet : '+msg+'\n\nPouvez-vous me proposer un devis ?';
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(text),'_blank','noopener');
+    say('Envoyé sur WhatsApp. Terminez l\'envoi dans l\'application.');form.reset();
+  });
+})();
+</script>
+</body>
+</html>
